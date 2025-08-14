@@ -1,0 +1,78 @@
+{
+  "backend": "tiny causal attention demo",
+  "adapter": "rank 3 residual",
+  "profiles": [
+    {
+      "prompt": "route urgent case",
+      "strongest_layer": 3,
+      "mean_l2": [
+        1.5979787105552827,
+        3.5514097698069342,
+        4.776008623259119
+      ],
+      "mean_cosine_distance": [
+        0.08836954464250475,
+        0.404587731741133,
+        0.6121445654652425
+      ]
+    },
+    {
+      "prompt": "route ordinary case",
+      "strongest_layer": 3,
+      "mean_l2": [
+        1.2871710929879443,
+        2.4464532300948405,
+        2.983320975100044
+      ],
+      "mean_cosine_distance": [
+        0.055660686514369916,
+        0.17558735744117102,
+        0.16902795019025066
+      ]
+    },
+    {
+      "prompt": "archive completed case",
+      "strongest_layer": 3,
+      "mean_l2": [
+        1.0691030967500657,
+        1.6125628756352421,
+        2.7048878794465687
+      ],
+      "mean_cosine_distance": [
+        0.057510512965764336,
+        0.10560730731970254,
+        0.19717370000613668
+      ]
+    },
+    {
+      "prompt": "urgent route ticket",
+      "strongest_layer": 3,
+      "mean_l2": [
+        2.292391646125921,
+        4.5580914225054014,
+        6.904872760823686
+      ],
+      "mean_cosine_distance": [
+        0.0950272771494692,
+        0.29516999923519444,
+        0.5423792316180498
+      ]
+    },
+    {
+      "prompt": "route urgent ticket",
+      "strongest_layer": 3,
+      "mean_l2": [
+        2.312934501679864,
+        4.6463262130287415,
+        6.504855410536233
+      ],
+      "mean_cosine_distance": [
+        0.09997232678477985,
+        0.35081552993748355,
+        0.5472869385670723
+      ]
+    }
+  ],
+  "initial_loss": 1.0949229564128657,
+  "final_loss": 0.14942745517341263
+}
