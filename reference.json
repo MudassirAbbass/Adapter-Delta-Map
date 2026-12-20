@@ -1,0 +1,102 @@
+{
+  "metrics": {
+    "Base accuracy": "75.0%",
+    "Adapted": "80.0%",
+    "Holdout": 40
+  },
+  "columns": [
+    "Layer",
+    "Mean L2",
+    "Peak L2",
+    "Cosine distance"
+  ],
+  "rows": [
+    [
+      1,
+      0.08712,
+      0.1073,
+      0.005591
+    ],
+    [
+      2,
+      0.0759,
+      0.14585,
+      0.005234
+    ],
+    [
+      3,
+      0.09625,
+      0.20424,
+      0.004555
+    ],
+    [
+      4,
+      0.09216,
+      0.19733,
+      0.005328
+    ],
+    [
+      5,
+      0.07105,
+      0.16008,
+      0.00598
+    ],
+    [
+      6,
+      0.01952,
+      0.03844,
+      0.002454
+    ]
+  ],
+  "chart": [
+    0.08712293629522576,
+    0.0759020019345169,
+    0.09625018240416112,
+    0.0921600818087162,
+    0.07104996039673393,
+    0.019521913922323386
+  ],
+  "heat": [
+    [
+      0.10730345051346027,
+      0.03639615626402571,
+      0.03331526148296846,
+      0.017633228426838603,
+      0.031235811864986175,
+      0.012851880277232145
+    ],
+    [
+      0.08082120382194903,
+      0.1458475751670797,
+      0.20424453418003755,
+      0.19732886069037722,
+      0.1600757288586653,
+      0.03844287986506233
+    ],
+    [
+      0.07324415455026796,
+      0.04546227437244533,
+      0.05119075154947739,
+      0.06151815630893273,
+      0.021838340466550348,
+      0.00727098162467569
+    ]
+  ],
+  "labels": [
+    "A wonderful evening.",
+    "What a waste of money.",
+    "The service was acceptable."
+  ],
+  "caption": "Mean L2 change across prompts by encoder layer",
+  "note": "Amazon readout · Yelp residual fit · IMDb holdout. Each rank-one probe acts on a frozen layer’s pooled output independently. Changes do not propagate into subsequent layers.",
+  "source": "UCI Sentiment",
+  "model": "MiniLM L6 · int8",
+  "parameter": 1.0,
+  "query": "A wonderful evening.\nWhat a waste of money.\nThe service was acceptable.",
+  "elapsed_ms": 2916,
+  "assets": {
+    "model.onnx": "afdb6f1a0e45b715d0bb9b11772f032c399babd23bfc31fed1c170afc848bdb1",
+    "reviews.zip": "afc26626d710899948693e1a61405dce197f57ffa719fa1130d346b4cc095343",
+    "tokenizer.json": "da0e79933b9ed51798a3ae27893d3c5fa4a201126cef75586296df9b4d2c62a0"
+  }
+}
